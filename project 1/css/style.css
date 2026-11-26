@@ -1,0 +1,146 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #ff8000; /* Swiggy orange */
+    color: #333;
+}
+
+/* Header section */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff9933;
+    padding: 20px 40px;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Swiggy title and logo */
+header h1 {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Add logo beside title */
+header h1::before {
+    content: "";
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/en/1/12/Swiggy_logo.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 12px;
+}
+
+/* Navigation list */
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header ul li {
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s, color 0.3s;
+}
+
+header ul li:hover {
+    color: #fff8e7;
+    transform: scale(1.1);
+}
+
+/* Main content */
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Paragraph styling */
+main p {
+    color: white;
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Image styling */
+main img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    margin: 15px;
+    border-radius: 10px;
+    transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+/* Image hover animation */
+main img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* List under main */
+main ul {
+    list-style: none;
+    margin-top: 20px;
+    color: white;
+    font-size: 1.3rem;
+}
+
+main ul li {
+    margin: 10px 0;
+    transition: transform 0.3s ease;
+}
+
+main ul li:hover {
+    transform: translateY(-3px);
+}
+
+/* Footer styling */
+footer {
+    background-color: #ff9933;
+    text-align: center;
+    padding: 15px 0;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    main img {
+        width: 90%;
+        height: auto;
+    }
+}
